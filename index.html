@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مصطفى // neovim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <main class="wrap">
+    <header class="statusbar">
+      <span class="s-left">NORMAL</span>
+      <span class="s-file">~/mostafa.txt</span>
+      <span class="s-right">UTF-8</span>
+    </header>
+
+    <section class="term" id="term">
+      <div class="log" id="log"></div>
+
+      <form class="prompt" id="form">
+        <span class="ps1">mostafa@dev</span>
+        <span class="ps2">❯</span>
+        <input type="text" id="cmd" autocomplete="off" spellcheck="false" />
+        <span class="cursor"></span>
+      </form>
+    </section>
+
+    <footer class="hint">
+      اكتب <b>help</b> لعرض الأوامر · <b>tab</b> لإكمال الأمر
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
